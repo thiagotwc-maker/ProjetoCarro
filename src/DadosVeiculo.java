@@ -1,6 +1,11 @@
+
+import java.util.Scanner;
+
 public class DadosVeiculo {
 
     public static void main(String[] args) {
+        
+        Scanner s = new Scanner(System.in);
 
         Carro carro1 = new Carro("Ford Mustang", 1980);
         carro1.getModelo();
